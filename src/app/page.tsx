@@ -32,7 +32,7 @@ export default function Home() {
           width={388}
           height={388}
           alt="Cyber Image"
-          className="absolute inset-0 m-auto z-0" 
+          className="absolute inset-0 m-auto z-0 max-w-[53vh]" 
         />
         {/* Header */}
         <div className={`flex justify-between ${geo.className} p-4 pt-3`}>
